@@ -1,0 +1,1123 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+@font-face {
+    font-family: Lora;
+    src: url(../fonts/BoldItalic.ttf);
+}
+
+@font-face {
+    font-family: Lora_bold;
+    src: url(../fonts/Lora_bold.ttf);
+}
+
+@font-face {
+    font-family: Montserrat;
+    src: url(../fonts/Montserrat_bold.ttf);
+}
+
+@font-face {
+    font-family: Montserrat_sm;
+    src: url(../fonts/Montserrat_semibold.ttf);
+}
+
+@font-face {
+    font-family: Montserrat_med;
+    src: url(../fonts/Montserrat_medium.ttf);
+}
+
+@font-face {
+    font-family: Montserrat_r;
+    src: url(../fonts/Montserrat_regular.ttf);
+}
+
+@font-face {
+    font-family: Roboto_med;
+    src: url(../fonts/ofont.ru_Roboto\ Medium.ttf);
+}
+
+.Site {
+    width: 1600px;
+    height: 6492px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.container {
+    width: 1600px;
+    height: 1024px;
+    background-color: #FFFFFF;
+    margin: 0 auto;
+    position: relative;
+}
+
+.header {
+    width: 1600px;
+    height: 102px;
+    background-color: #202020;
+    display: flex;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 28px;
+    color: #FFA520;
+    font-family: Lora;
+    margin-left: 215px;
+    /* margin-top: 34px; */
+}
+
+.logo:after {
+    content: '.';
+    color: #FCFCFC;
+    font-family: Lora;
+}
+
+.home {
+    margin-left: 191px;
+    align-items: center;
+    font-size: 16px;
+    color: #FFFFFF;
+    display: flex;
+    font-family: Montserrat;
+    text-decoration: none;
+}
+
+.header_buttons {
+    margin-left: 43px;
+    align-items: center;
+    font-family: Montserrat_sm;
+    display: flex;
+    color: #FFFFFF;
+    opacity: 70%;
+    text-decoration: none;
+    line-height: 120%;
+}
+
+.LogIn {
+  border: 1.5px solid #FCFCFC;
+  width: 104px;
+  height: 44px;
+  background: none;
+
+  color: #FCFCFC;
+  font-size: 18px;
+  align-items: center;
+  justify-content: center;
+  margin-left: 128px;
+  margin-top: 28px;
+  display: flex;
+  font-family: Montserrat_med;
+  text-decoration: none;
+  line-height: 120%;
+}
+
+.register {
+  border: 1px solid #FFA520;
+  width: 123px;
+  height: 44px;
+  background: #FFA520;
+
+  color: #FCFCFC;
+  font-size: 18px;
+  align-items: center;
+  justify-content: center;
+  margin-left: 16px;
+  margin-top: 28px;
+  display: flex;
+  font-family: Montserrat_med;
+  text-decoration: none;
+  line-height: 120%;
+}
+
+.img1 {
+    width: 686px;
+    height: 923px;
+    float: right;
+}
+
+.text1 {
+    font-size: 60px;
+    font-family: Montserrat;
+    margin-left: 210px;
+    margin-top: 160px;
+}
+
+.text2 {
+    font-size: 20px;
+    font-family: Montserrat_r;
+    margin-top: 32px;
+    margin-left: 215px;
+    line-height: 160%;
+    color: #202020;
+}
+
+.email_cont {
+    width: 580px;
+    height: 66px;
+    background-color: #FCFCFC;
+    margin-top: 60px;
+    margin-left: 215px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0px 20px 60px rgba(8, 8, 9, 8%);
+}
+
+.mail_logo {
+    /* margin-top: 17px; */
+    margin-left: 12px;
+}
+
+.input_mail {
+    width: 210px;
+    height: 26px;
+    margin-left: 8px;
+    font-size: 16px;
+    font-family: Montserrat_r;
+    border: none;
+    align-items: center;
+}
+
+.send_mail {
+    width: 87px;
+    height: 42px;
+    margin-left: 219px;
+    background-color: #202020;
+    color: #FCFCFC;
+    font-size: 16px;
+    font-family: Montserrat_med;
+    margin-top: -4px;
+}
+
+.video {
+    width: 300px;
+    height: 156px;
+    margin-left: 215px;
+    margin-top: 62px;
+}
+
+.Item_cont {
+    width: 430px;
+    height: 122px;
+    margin-left: 764px;
+    margin-top: -70px;
+    background-color: #FCFCFC;
+    border: 2.5px solid #000000;
+    position: absolute;
+}
+
+.Item_stock {
+    width: 123px;
+    height: 62px;
+    background-color: #FFA520;
+    color: #FCFCFC;
+    font-family: Montserrat;
+    font-size: 32px;
+    margin-left: 40px;
+    margin-top: 29px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.Item_sold {
+    font-family: Montserrat_med;
+    font-size: 24px;
+    color: #202020;
+    margin-left: 192px;
+    margin-top: -60px;
+}
+
+.rectangle {
+    width: 199px;
+    height: 5px;
+    opacity: 80%;
+    background-color: #202020;
+    border: 0.5px solid #202020;
+    border-radius: 3px;
+    margin-left: 191px;
+    margin-top: 7px;
+}
+
+.rectangle1 {
+    width: 128px;
+    height: 5px;
+    opacity: 80%;
+    background-color: #202020;
+    border: 0.5px solid #202020;
+    border-radius: 3px;
+    margin-left: 191px;
+    margin-top: 8px;
+}
+
+.container1 {
+    width: 1600px;
+    height: 280px;
+    background-color: #202020;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.monica {
+    width: 119.69px;
+    height: 120px;
+    margin-left: 261px;
+    margin-top: 80px;
+}
+
+.pegasus {
+    width: 120px;
+    height: 120px;
+    margin-left: 119.89px;
+    margin-top: 80px;
+}
+
+.boutique {
+    width: 119.69px;
+    height: 120px;
+    margin-left: 119.89px;
+    margin-top: 80px;
+}
+
+.royalty {
+    width: 119.69px;
+    height: 120px;
+    margin-left: 119.89px;
+    margin-top: 80px;
+}
+
+.emblem {
+    width: 119.69px;
+    height: 120px;
+    margin-left: 119.89px;
+    margin-top: 80px;
+}
+
+.container2 {
+    width: 1391px;
+    height: 916px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    margin-top: 140px;
+    margin-left: 210px;
+    display: flex;
+    position: relative;
+}
+
+.text3 {
+    width: 430px;
+    height: 189px;
+    font-size: 48px;
+    font-family: Montserrat;
+    color: #202020;
+    margin-top: 19px;
+    margin-left: 76px;
+    line-height: 132%;
+    letter-spacing: -1px;
+    text-align: center;
+}
+
+.text4 {
+    width: 432px;
+    height: 116px;
+    font-size: 18px;
+    font-family: Montserrat_r;
+    line-height: 160%;
+    color: #202020;
+    margin-top: 240px;
+    margin-left: -430px;
+    text-align: center;
+}
+
+/* .image1_z {
+    width: 798px;
+    height: 482px;
+    margin-left: 613px;
+    display: flex;
+    position: relative;
+} */
+
+.image1 {
+    width: 798px;
+    height: 482px;
+    margin-left: 85px;
+    display: flex;
+    position: relative;
+}
+
+.image1_sale {
+    width: 798px;
+    height: 113px;
+    background-color: #202020;
+    margin-top: 369px;
+    margin-left: 593px;
+    display: flex;
+    position: absolute;
+}
+
+.badge_product {
+    width: 300px;
+    height: 29px;
+    font-size: 24px;
+    font-family: Montserrat_sm;
+    letter-spacing: -0.5px;
+    line-height: 120%;
+    margin-top: 24px;
+    margin-left: 76.83px;
+    color: #FFFFFF;
+}
+
+.dollars {
+   font-size: 20px;
+   font-family: Montserrat;
+   line-height: 120%;
+   margin-top: 65px;
+   margin-left: -300px; 
+   color: #ffb90e;
+}
+
+.stars {
+    width: 108.59px;
+    height: 18px;
+    margin-left: 443px;
+    margin-top: 29px;
+}
+
+/* .image2_z {
+    width: 780px;
+    height: 480px;
+    margin-top: 436px;
+} */
+
+.image2 {
+    width: 780px;
+    height: 480px;
+    margin-left: -1391px;
+    margin-top: 436px;
+}
+
+.image2_sale {
+    width: 779px;
+    height: 113px;
+    background-color: #202020;
+    margin-top: 803px;
+    display: flex;
+    position: absolute;
+}
+
+.stars1 {
+    width: 108.59px;
+    height: 18px;
+    margin-left: 429px;
+    margin-top: 29px;
+}
+
+.zero {
+    font-size: 24px;
+    font-family: Roboto_med;
+    line-height: 120%;
+    margin-top: 511px;
+    margin-left: 84px;
+    color: #707070;
+}
+
+
+.my-line {
+  border: none;
+  border-top: 2.5px solid #707070;
+  width: 117px;
+  margin: 0;
+  margin-top: 523px;
+  margin-left: 13px;
+}
+
+.zero1 {
+    font-size: 24px;
+    font-family: Roboto_med;
+    line-height: 120%;
+    color: #ffb90e;
+    margin-top: 511px;
+    margin-left: 12px;
+}
+
+.left_strelka {
+    width: 20px;
+    height: 20px;
+    margin-top: 515px;
+    margin-left: 60px;
+}
+
+.right_strelka {
+    width: 20px;
+    height: 20px;
+    margin-top: 515px;
+    margin-left: 20px;
+}
+
+.shop_now {
+    width: 144px;
+    height: 46px;
+    background-color: #FFA520;
+    color: #FFFFFF;
+    margin-top: 755px;
+    margin-left: -317px;
+    border: none;
+    font-size: 18px;
+    font-family: Montserrat_sm;
+}
+
+.gmail {
+    font-size: 24px;
+    font-family: Montserrat_med;
+    color: #202020;
+    margin-top: 840px;
+    margin-left: -144px;
+}
+
+.container3 {
+    width: 1395px;
+    height: 753px;
+    background-color: #FFFFFF;
+    margin-top: 140px;
+    margin-left: 206px;
+    display: flex;
+}
+
+.image3 {
+    width: 685px;
+    height: 753px;
+    margin-left: 203px;
+}
+
+.text5 {
+    font-size: 48px;
+    font-family: Montserrat;
+    line-height: 132%;
+    letter-spacing: -0.9px;
+    text-align: center;
+    margin-top: 25px;
+    margin-left: 9px;
+}
+
+.text_cont {
+    width: 601px;
+    height: 516px;
+    margin-left: -1386px;
+    margin-top: 211px;
+    display: flex;
+}
+
+.circle-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #202020;
+}
+
+.line {
+    width: 3px;
+    height: 96px;
+    margin-top: 88px;
+    margin-left: -20px;
+}
+
+.icon {
+    width: 39.18px;
+    height: 40px;
+    margin-top: 20px;
+    margin-left: -61px;
+}
+
+.circle-icon1 {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #202020;
+  margin-top: 192px;
+  margin-left: -44px;
+}
+
+.line1 {
+    width: 3px;
+    height: 96px;
+    margin-top: 280px;
+    margin-left: -18px;
+}
+
+.icon1 {
+    width: 36px;
+    height: 36px;
+    margin-top: 214px;
+    margin-left: -59px;
+}
+
+.circle-icon2 {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #202020;
+  margin-top: 384px;
+  margin-left: -44px;
+}
+
+.icon2 {
+    width: 40px;
+    height: 40px;
+    margin-top: 405px;
+    margin-left: -60px;
+}
+
+.cont3_bigtext {
+    font-size: 28px;
+    font-family: Montserrat;
+    color: #202020;
+    line-height: 120%;
+    margin-top: 1px;
+    margin-left: 49px;
+}
+
+.cont3_text {
+    font-size: 16px;
+    font-family: Montserrat_r;
+    line-height: 160%;
+    color: #202020;
+    margin-top: 56px;
+    margin-left: -296px;
+}
+
+.cont3_bigtext1 {
+    font-size: 28px;
+    font-family: Montserrat;
+    color: #202020;
+    line-height: 120%;
+    margin-top: 193px;
+    margin-left: -470px;
+}
+
+.cont3_text1 {
+    font-size: 16px;
+    font-family: Montserrat_r;
+    line-height: 160%;
+    color: #202020;
+    margin-top: 248px;
+    margin-left: -264px;
+}
+
+.cont3_bigtext2 {
+    font-size: 28px;
+    font-family: Montserrat;
+    color: #202020;
+    line-height: 120%;
+    margin-top: 385px;
+    margin-left: -470px;
+}
+
+.cont3_text2 {
+    font-size: 16px;
+    font-family: Montserrat_r;
+    line-height: 160%;
+    color: #202020;
+    margin-top: 440px;
+    margin-left: -310px;
+}
+
+.container4 {
+    width: 1200px;
+    height: 500px;
+    margin: 0 auto;
+    position: relative;
+    margin-top: 140px;
+    display: flex;
+}
+
+.image4 {
+    width: 594px;
+    height: 508px;
+    margin-left: 12px;
+}
+
+.image5 {
+    width: 586px;
+    height: 500px;
+    margin-left: 600px;
+    position: absolute;
+    z-index: 1;
+}
+
+.cont4_text {
+    width: 300px;
+    height: 150px;
+    margin-top: 51px;
+    margin-left: -540px;
+    display: flex;
+}
+
+.text6 {
+    font-size: 14px;
+    font-family: Lora_bold;
+    line-height: 120%;
+    color: #FFFFFF;
+    margin-top: 2px;
+    margin-left: 2px;
+}
+
+.text7 {
+    font-size: 32px;
+    font-family: Montserrat;
+    line-height: 120%;
+    letter-spacing: -0.6px;
+    color: #FFFFFF;
+    margin-top: 30px;
+    margin-left: -136px;
+}
+
+.text8 {
+    font-size: 16px;
+    font-family: Montserrat_med;
+    line-height: 120%;
+    letter-spacing: -0.2px;
+    color: #FFFFFF;
+    margin-top: 130px;
+    margin-left: -282px;
+}
+
+.arrow1 {
+    width: 16px;
+    height: 16px;
+    margin-left: 11px; 
+    margin-top: 132px;
+}
+
+.text9 {
+    font-size: 14px;
+    font-family: Lora_bold;
+    line-height: 120%;
+    color: #FFFFFF;
+    margin-top: 53px;
+    margin-left: 286px;
+    z-index: 2;
+}
+
+.text0 {
+    font-size: 32px;
+    font-family: Montserrat;
+    line-height: 120%;
+    letter-spacing: -0.6px;
+    color: #FFFFFF;
+    margin-top: 82px;
+    margin-left: -136px;
+    z-index: 2;
+}
+
+.text10 {
+    font-size: 16px;
+    font-family: Montserrat_med;
+    line-height: 120%;
+    letter-spacing: -0.2px;
+    color: #FFFFFF;
+    margin-top: 182px;
+    margin-left: -279px;
+    z-index: 2;
+}
+
+.arrow2 {
+    width: 16px;
+    height: 16px;
+    margin-left: 11px; 
+    margin-top: 183px;
+    z-index: 2;
+}
+
+.container5 {
+    width: 1600px;
+    height: 836px;
+    margin-top: 139px;
+    display: flex;
+}
+
+.container5_1 {
+    width: 1600px;
+    height: 582px;
+    background-color: #202020;
+    position: absolute;
+    z-index: 1;
+    display: flex;
+}
+
+.text11 {
+    font-size: 48px;
+    font-family: Montserrat;
+    line-height: 120%;
+    color: #FFFFFF;
+    margin-top: 141px;
+    margin-left: 207px;
+}
+
+.text12 {
+    font-size: 16px;
+    font-family: Montserrat_r;
+    line-height: 160%;
+    color: #FFFFFF;
+    margin-left: -518px;
+    margin-top: 224px
+}
+
+.button {
+    width: 194px;
+    height: 46px;
+    background-color: #FFA520;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-family: Montserrat_sm;
+    line-height: 120%;
+    margin-top: 341px;
+    margin-left: -410px;
+    border: none;
+}
+
+.image6 {
+    width: 685px;
+    height: 696px;
+    margin-top: 140px;
+    margin-left: 915px;
+    z-index: 2;
+}
+
+.image7 {
+    width: 502px;
+    height: 357px;
+    margin-left: -1187px;
+    margin-top: 479px;
+    z-index: 2;
+}
+
+.image6_sale {
+    width: 685px;
+    height: 113px;
+    background-color: #202020;
+    margin-top: 723px;
+    margin-left: -685px;
+    display: flex;
+    z-index: 3;
+}
+
+.badge_product1 {
+    width: 300px;
+    height: 29px;
+    font-size: 24px;
+    font-family: Montserrat_sm;
+    letter-spacing: -0.5px;
+    line-height: 120%;
+    margin-top: 24px;
+    margin-left: 70.6px;
+    color: #FFFFFF;
+}
+
+.dollars1 {
+   font-size: 20px;
+   font-family: Montserrat;
+   line-height: 120%;
+   margin-top: 65px;
+   margin-left: -301px; 
+   color: #ffb90e;
+}
+
+.stars2 {
+    width: 108.59px;
+    height: 18px;
+    margin-left: 345px;
+    margin-top: 29px;
+}
+
+.image7_sale {
+    width: 385px;
+    height: 113px;
+    background-color: #202020;
+    margin-top: 723px;
+    margin-left: -502px;
+    display: flex;
+    z-index: 3;
+}
+
+.badge_product2 {
+    width: 300px;
+    height: 29px;
+    font-size: 24px;
+    font-family: Montserrat_sm;
+    letter-spacing: -0.5px;
+    line-height: 120%;
+    margin-top: 28px;
+    margin-left: 73px;
+    color: #FFFFFF;
+}
+
+.USD {
+   font-size: 16px;
+   font-family: Montserrat_med;
+   line-height: 120%;
+   margin-top: 67px;
+   margin-left: -301px; 
+   color: #FFFFFF;
+}
+
+.container6 {
+    width: 1180px;
+    height: 934px;
+    display: flex;
+    margin-top: 140px;
+    margin-left: 215px;
+}
+
+.text13 {
+    font-size: 48px;
+    font-family: Montserrat;
+    line-height: 120%;
+    color: #202020;
+    text-align: right;
+    margin-left: 831px;
+    margin-top: 1px;
+}
+
+.Inst_image1 {
+    width: 369px;
+    height: 363px;
+    margin-left: -1168px;
+    margin-top: 176px;
+}
+
+.Inst_image2 {
+    width: 369px;
+    height: 363px;
+    margin-left: 32px;
+    margin-top: 176px;
+}
+
+.Inst_image5 {
+    width: 369px;
+    height: 363px;
+    margin-top: 176px;
+    margin-left: 32px;
+}
+
+.Instagram {
+    width: 114px;
+    height: 115px;
+    background-color: #202020;
+    margin-top: 695px;
+    margin-left: -1044px;
+    z-index: 1;
+}
+
+.Instagram1 {
+    margin-top: 28px;
+    margin-left: 27px;
+}
+
+.Inst_image3 {
+    width: 369px;
+    height: 363px;
+    margin-top: 571px;
+    margin-left: 159px;
+}
+
+.Inst_image4 {
+    width: 369px;
+    height: 363px;
+    margin-top: 571px;
+    margin-left: 32px;
+}
+
+.footer {
+    width: 1600px;
+    height: 409px;
+    background-color: #202020;
+    margin-top: 140px;
+    display: flex;
+}
+
+.logo1 {
+    display: flex;
+    font-size: 28px;
+    color: #FFA520;
+    font-family: Lora;
+    margin-left: 3px;
+    margin-top: 10px;
+}
+
+.logo1:after {
+    content: '.';
+    color: #FCFCFC;
+    font-family: Lora;
+}
+
+.content {
+    width: 1046px;
+    height: 214px;
+    margin-top: 81px;
+    margin-left: 278px;
+}
+
+.group {
+    width: 280px;
+    height: 194px;
+}
+
+.location {
+    margin-top: 16px;
+}
+
+.group_text {
+    font-size: 14px;
+    font-family: Montserrat_med;
+    color: #CCCCCC;
+    margin-left: 29px;
+    margin-top: -21px;
+}
+
+.mail {
+    margin-top: 13px;
+}
+
+.facebook {
+    margin-top: 32px;
+}
+
+.twitter {
+    margin-left: 38px;
+    margin-top: -26px;
+    display: flex;
+}
+
+.instagram2 {
+    margin-left: 80px;
+    margin-top: -22px;
+    display: flex;
+}
+
+.pinterest {
+    margin-left: 118px;
+    margin-top: -20px;
+    display: flex;
+}
+
+.group2 {
+    width: 620px;
+    height: 214px;
+    margin-left: 433px;
+    margin-top: -200px;
+    display: flex;
+}
+
+.group2_1 {
+    width: 125px;
+    height: 214px;
+}
+
+.group2_2 {
+    width: 330px;
+    height: 167px;
+    margin-left: 161px;
+}
+
+.about_us {
+    font-size: 20px;
+    font-family: Montserrat_sm;
+    color: #FFFFFF;
+    margin-left: 1px;
+    margin-top: 1px;
+}
+
+.about_us1 {
+    font-size: 16px;
+    font-family: Montserrat_r;
+    line-height: 200%;
+    color: #CCCCCC;
+    margin-top: 27px;
+    margin-left: 1px;
+    text-decoration: none;
+}
+
+.newsletter {
+    font-size: 20px;
+    font-family: Montserrat;
+    color: #FFFFFF;
+    margin-top: 1px;
+    margin-left: 1px;
+}
+
+.newsletter1 {
+    font-size: 14px;
+    font-family: Montserrat_med;
+    color: #CCCCCC;
+    margin-top: 28px;
+    margin-left: 1px;
+    line-height: 145%;
+}
+
+.input_adress1 {
+    width: 177px;
+    height: 22px;
+    margin-left: 1px;
+    margin-top: 38px;
+    font-size: 14px;
+    font-family: Montserrat_med;
+    border: none;
+    color: #CCCCCC;
+    background-color: #202020;
+}
+
+.send {
+    background-color: #202020;
+    border: none;
+    margin-left: 285px;
+    margin-top: -23px;
+    display: flex;
+}
+
+.line2 {
+    width: 290px;
+    border: none;
+    border-bottom: 1px solid #CCCCCC;
+    outline: none;
+    padding: 9px;
+    margin-top: -10px;
+}
+
+.line3 {
+    width: 1600px;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 20%);
+    outline: none;
+}
+
+.line3_cont {
+    width: 1600px;
+    height: 1px;
+    margin-top: 333px;
+    margin-left: -1324px;
+}
+
+.copyright {
+    width: 1060px;
+    height: 19px;
+    display: flex;
+    margin-left: -1315px;
+    margin-top: 363px;
+}
+
+.copyright_text {
+    font-size: 14px;
+    font-family: Montserrat_r;
+    line-height: 120%;
+    color: #FFFFFF;
+    margin-top: 2px;
+    margin-left: 2px;
+}
+
+.pay {
+    margin-left: 398px;
+}
